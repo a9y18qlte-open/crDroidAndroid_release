@@ -1,3 +1,3 @@
-# crDroidAndroid_release
+# crDroid for Samsung Galaxy A9 (2018)
 
-crDroid Android builds for Samsung Galaxy A9 (2018) (a9y18qlte).
+[Releases](https://github.com/a9y18qlte-open/crDroidAndroid_release/releases)
